@@ -59,7 +59,7 @@
                         <h4 data-toc-skip class="author">Ivan Jacob
 Agaloos Pesigan</h4>
             
-            <h4 data-toc-skip class="date">2026-12-03 04:33:25</h4>
+            <h4 data-toc-skip class="date">2026-12-04 05:35:45</h4>
       
       <small class="dont-index">Source: <a href="https://github.com/ijapesigan/miHelper/blob/main/vignettes/miHelper.Rmd" class="external-link"><code>vignettes/miHelper.Rmd</code></a></small>
       <div class="d-none name"><code>miHelper.Rmd</code></div>
@@ -112,7 +112,7 @@ data sets are imputed with <code>mice</code>
 <span><span class="op">)</span></span>
 <span><span class="fu"><a href="../reference/MICombine.html">MICombine</a></span><span class="op">(</span>object <span class="op">=</span> <span class="va">mifit</span><span class="op">)</span><span class="op">$</span><span class="va">est</span></span>
 <span><span class="co">#&gt; (Intercept)       Ozone     Solar.R        Wind       Month         Day </span></span>
-<span><span class="co">#&gt; 58.65631109  0.15818814  0.01015689 -0.27512146  2.12400831 -0.08638201</span></span></code></pre></div>
+<span><span class="co">#&gt; 57.35045970  0.15926733  0.01074664 -0.20522722  2.21094346 -0.10323503</span></span></code></pre></div>
 <p>Use the adjustment of Li, Raghunathan, and Rubin (1991).</p>
 <div class="sourceCode" id="cb4"><pre class="downlit sourceCode r">
 <code class="sourceCode R"><span><span class="fu"><a href="../reference/MICombine.html">MICombine</a></span><span class="op">(</span></span>
@@ -120,19 +120,19 @@ data sets are imputed with <code>mice</code>
 <span>  adj <span class="op">=</span> <span class="cn">TRUE</span></span>
 <span><span class="op">)</span><span class="op">$</span><span class="va">total_adj</span></span>
 <span><span class="co">#&gt;              (Intercept)         Ozone       Solar.R          Wind</span></span>
-<span><span class="co">#&gt; (Intercept) 15.467881214 -2.449691e-02 -6.395809e-03 -0.4277602967</span></span>
-<span><span class="co">#&gt; Ozone       -0.024496906  4.565797e-04 -4.769669e-05  0.0021167361</span></span>
-<span><span class="co">#&gt; Solar.R     -0.006395809 -4.769669e-05  3.967331e-05 -0.0001614201</span></span>
-<span><span class="co">#&gt; Wind        -0.427760297  2.116736e-03 -1.614201e-04  0.0330784889</span></span>
-<span><span class="co">#&gt; Month       -1.093799471 -9.379750e-04  2.461951e-04  0.0061931100</span></span>
-<span><span class="co">#&gt; Day         -0.067640752 -9.555539e-06  5.542167e-05 -0.0001924534</span></span>
+<span><span class="co">#&gt; (Intercept) 18.578600206 -3.234197e-02 -7.925712e-03 -0.5276667204</span></span>
+<span><span class="co">#&gt; Ozone       -0.032341968  5.350116e-04 -5.273774e-05  0.0027073989</span></span>
+<span><span class="co">#&gt; Solar.R     -0.007925712 -5.273774e-05  4.662853e-05 -0.0001956615</span></span>
+<span><span class="co">#&gt; Wind        -0.527666720  2.707399e-03 -1.956615e-04  0.0405643841</span></span>
+<span><span class="co">#&gt; Month       -1.279063267 -8.847681e-04  3.078604e-04  0.0077875099</span></span>
+<span><span class="co">#&gt; Day         -0.076446059 -7.245176e-05  7.645800e-05 -0.0005366740</span></span>
 <span><span class="co">#&gt;                     Month           Day</span></span>
-<span><span class="co">#&gt; (Intercept) -1.0937994708 -6.764075e-02</span></span>
-<span><span class="co">#&gt; Ozone       -0.0009379750 -9.555539e-06</span></span>
-<span><span class="co">#&gt; Solar.R      0.0002461951  5.542167e-05</span></span>
-<span><span class="co">#&gt; Wind         0.0061931100 -1.924534e-04</span></span>
-<span><span class="co">#&gt; Month        0.1458769345  3.157421e-04</span></span>
-<span><span class="co">#&gt; Day          0.0003157421  3.632316e-03</span></span></code></pre></div>
+<span><span class="co">#&gt; (Intercept) -1.2790632674 -7.644606e-02</span></span>
+<span><span class="co">#&gt; Ozone       -0.0008847681 -7.245176e-05</span></span>
+<span><span class="co">#&gt; Solar.R      0.0003078604  7.645800e-05</span></span>
+<span><span class="co">#&gt; Wind         0.0077875099 -5.366740e-04</span></span>
+<span><span class="co">#&gt; Month        0.1676209088  5.595910e-04</span></span>
+<span><span class="co">#&gt; Day          0.0005595910  4.217147e-03</span></span></code></pre></div>
 </div>
 <div class="section level2 unnumbered">
 <h2 class="unnumbered" id="references">References<a class="anchor" aria-label="anchor" href="#references"></a>
