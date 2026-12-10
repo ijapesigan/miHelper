@@ -21,10 +21,12 @@
 #' @family Multiple Imputation Helper Functions
 #' @keywords miHelper combine
 #' @noRd
-.Nu2Reiter <- function(M,
-                       k,
-                       ariv,
-                       df_complete) {
+.Nu2Reiter <- function(
+  M,
+  k,
+  ariv,
+  df_complete
+) {
   nustar_complete <- (
     (df_complete + 1) / (df_complete + 3)
   ) * df_complete

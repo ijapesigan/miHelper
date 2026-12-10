@@ -72,7 +72,9 @@
 #' @export
 #' @family Multiple Imputation Helper Functions
 #' @keywords miHelper fit
-MIFit <- function(x,
-                  ...) {
+MIFit <- function(
+  x,
+  ...
+) {
   UseMethod(generic = "MIFit")
 }

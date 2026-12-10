@@ -1,9 +1,7 @@
 ## ---- test-miHelper-mi-combine
 lapply(
   X = 1,
-  FUN = function(i,
-                 text,
-                 tol) {
+  FUN = function(i, text, tol) {
     testthat::skip_on_cran()
     testthat::test_that(
       desc = paste(text, "pooled lm equals the average"),

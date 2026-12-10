@@ -1,9 +1,11 @@
 #' @rdname MIFit
 #' @name MIFit
 #' @export
-MIFit.norm <- function(x,
-                       fit,
-                       ...) {
+MIFit.norm <- function(
+  x,
+  fit,
+  ...
+) {
   out <- .MIFitObject(
     mi = x,
     fit = fit

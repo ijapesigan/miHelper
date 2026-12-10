@@ -27,9 +27,11 @@
 #' @family Multiple Imputation Helper Functions
 #' @keywords miHelper combine
 #' @noRd
-.Nu2Li <- function(M,
-                   k,
-                   ariv) {
+.Nu2Li <- function(
+  M,
+  k,
+  ariv
+) {
   x <- k * M - k
   if (x <= 4) {
     out <- (

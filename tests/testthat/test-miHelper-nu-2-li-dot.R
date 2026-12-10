@@ -1,9 +1,7 @@
 ## ---- test-miHelper-nu-2-li-dot
 lapply(
   X = 1,
-  FUN = function(i,
-                 text,
-                 tol) {
+  FUN = function(i, text, tol) {
     testthat::test_that(
       desc = paste(text, "k * (M - 1) <= 4"),
       code = {

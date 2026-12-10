@@ -12,8 +12,10 @@
 #' @family Multiple Imputation Helper Functions
 #' @keywords miHelper combine
 #' @noRd
-.DFRubin <- function(rmi,
-                     M) {
+.DFRubin <- function(
+  rmi,
+  M
+) {
   (
     M - 1
   ) * (

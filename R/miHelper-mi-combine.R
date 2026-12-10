@@ -153,8 +153,10 @@
 #' @export
 #' @family Multiple Imputation Helper Functions
 #' @keywords miHelper combine
-MICombine <- function(object,
-                      adj = FALSE) {
+MICombine <- function(
+  object,
+  adj = FALSE
+) {
   stopifnot(
     methods::is(
       object = object,

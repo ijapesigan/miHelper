@@ -65,8 +65,10 @@
 }
 
 # a stand-in for a norm2 "norm" object (norm2 is archived on CRAN)
-.TestNormObject <- function(data,
-                            method = "MCMC") {
+.TestNormObject <- function(
+  data,
+  method = "MCMC"
+) {
   imp <- if (method == "MCMC") {
     lapply(
       X = 1:2,

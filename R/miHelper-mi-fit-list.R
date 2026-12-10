@@ -1,9 +1,11 @@
 #' @rdname MIFit
 #' @name MIFit
 #' @export
-MIFit.list <- function(x,
-                       fit,
-                       ...) {
+MIFit.list <- function(
+  x,
+  fit,
+  ...
+) {
   out <- .MIFitList(
     x = x,
     fit = fit

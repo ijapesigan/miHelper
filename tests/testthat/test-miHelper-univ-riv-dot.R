@@ -1,9 +1,7 @@
 ## ---- test-miHelper-univ-riv-dot
 lapply(
   X = 1,
-  FUN = function(i,
-                 text,
-                 tol) {
+  FUN = function(i, text, tol) {
     testthat::test_that(
       desc = paste(text, "known value"),
       code = {

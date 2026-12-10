@@ -30,8 +30,10 @@
 #' @family Multiple Imputation Helper Functions
 #' @keywords miHelper fit
 #' @noRd
-.MIFitObject <- function(mi,
-                         fit) {
+.MIFitObject <- function(
+  mi,
+  fit
+) {
   .MIFitList(
     x = MI2List(
       object = mi
