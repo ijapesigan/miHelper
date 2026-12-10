@@ -1,8 +1,7 @@
 ## ---- test-miHelper-nu-2-reiter-dot
 lapply(
   X = 1,
-  FUN = function(i,
-                 text) {
+  FUN = function(i, text) {
     testthat::test_that(
       desc = paste(text, "finite and above four"),
       code = {

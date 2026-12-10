@@ -14,9 +14,11 @@
 #' @family Multiple Imputation Helper Functions
 #' @keywords miHelper combine
 #' @noRd
-.DFBarnardRubin <- function(df_complete,
-                            df_rubin,
-                            rmi) {
+.DFBarnardRubin <- function(
+  df_complete,
+  df_rubin,
+  rmi
+) {
   1 / (
     (
       1 / df_rubin

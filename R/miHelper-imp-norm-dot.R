@@ -29,11 +29,13 @@
 #' @family Multiple Imputation Helper Functions
 #' @keywords miHelper mi internal
 #' @noRd
-.ImpNorm <- function(x,
-                     iter = 1000L,
-                     prior = "noninformative",
-                     ridge_df = 1,
-                     em = NULL) {
+.ImpNorm <- function(
+  x,
+  iter = 1000L,
+  prior = "noninformative",
+  ridge_df = 1,
+  em = NULL
+) {
   mat <- .CheckNorm(
     x = x,
     iter = iter,

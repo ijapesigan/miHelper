@@ -1,8 +1,7 @@
 ## ---- test-miHelper-mi-fit-object-dot
 lapply(
   X = 1,
-  FUN = function(i,
-                 text) {
+  FUN = function(i, text) {
     testthat::skip_on_cran()
     testthat::skip_if_not_installed(pkg = "mice")
     data <- .TestMissing()

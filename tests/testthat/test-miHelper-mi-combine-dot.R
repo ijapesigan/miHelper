@@ -1,9 +1,7 @@
 ## ---- test-miHelper-mi-combine-dot
 lapply(
   X = 1,
-  FUN = function(i,
-                 text,
-                 tol) {
+  FUN = function(i, text, tol) {
     pieces <- .TestCoefs()
     testthat::test_that(
       desc = paste(text, "known values (M = 2, k = 2)"),

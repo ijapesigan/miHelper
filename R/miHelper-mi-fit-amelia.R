@@ -1,9 +1,11 @@
 #' @rdname MIFit
 #' @name MIFit
 #' @export
-MIFit.amelia <- function(x,
-                         fit,
-                         ...) {
+MIFit.amelia <- function(
+  x,
+  fit,
+  ...
+) {
   out <- .MIFitObject(
     mi = x,
     fit = fit

@@ -1,8 +1,7 @@
 ## ---- test-miHelper-i-step-norm-dot
 lapply(
   X = 1,
-  FUN = function(i,
-                 text) {
+  FUN = function(i, text) {
     testthat::skip_on_cran()
     message(text)
     x <- as.matrix(x = datasets::airquality[, 1:4])

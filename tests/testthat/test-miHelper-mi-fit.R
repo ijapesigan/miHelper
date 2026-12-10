@@ -1,9 +1,7 @@
 ## ---- test-miHelper-mi-fit
 lapply(
   X = 1,
-  FUN = function(i,
-                 text,
-                 tol) {
+  FUN = function(i, text, tol) {
     testthat::skip_on_cran()
     data <- .TestMissing()
     fit <- stats::lm(

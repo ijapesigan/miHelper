@@ -29,8 +29,10 @@
 #' @family Multiple Imputation Helper Functions
 #' @keywords miHelper fit
 #' @noRd
-.MIFitList <- function(x,
-                       fit) {
+.MIFitList <- function(
+  x,
+  fit
+) {
   call0 <- stats::getCall(x = fit)
   call1 <- call0
   arg_names <- names(x = call0)

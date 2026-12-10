@@ -14,9 +14,11 @@
 #' @family Multiple Imputation Helper Functions
 #' @keywords miHelper combine
 #' @noRd
-.UnivRIV <- function(between,
-                     within,
-                     M) {
+.UnivRIV <- function(
+  between,
+  within,
+  M
+) {
   (
     (
       1 + (

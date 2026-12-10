@@ -37,10 +37,12 @@
 #' @family Multiple Imputation Helper Functions
 #' @keywords miHelper mi internal
 #' @noRd
-.EMNorm <- function(x,
-                    patterns,
-                    iter_max = 1000L,
-                    criterion = 1e-08) {
+.EMNorm <- function(
+  x,
+  patterns,
+  iter_max = 1000L,
+  criterion = 1e-08
+) {
   n <- nrow(x = x)
   p <- ncol(x = x)
   mu <- colMeans(x = x, na.rm = TRUE)

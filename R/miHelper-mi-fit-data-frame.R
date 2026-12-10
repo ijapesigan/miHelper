@@ -1,11 +1,13 @@
 #' @rdname MIFit
 #' @name MIFit
 #' @export
-MIFit.data.frame <- function(x,
-                             fit,
-                             M = 5,
-                             fun = "mice",
-                             ...) {
+MIFit.data.frame <- function(
+  x,
+  fit,
+  M = 5,
+  fun = "mice",
+  ...
+) {
   if (fun == "mice") {
     mi <- do.call(
       what = mice::mice,

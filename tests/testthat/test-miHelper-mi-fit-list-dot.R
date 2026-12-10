@@ -1,9 +1,7 @@
 ## ---- test-miHelper-mi-fit-list-dot
 lapply(
   X = 1,
-  FUN = function(i,
-                 text,
-                 tol) {
+  FUN = function(i, text, tol) {
     testthat::skip_on_cran()
     data <- .TestImputed()
     d <- data[[1]]
@@ -37,8 +35,7 @@ lapply(
       code = {
         lapply(
           X = seq_along(along.with = data),
-          FUN = function(j,
-                         tol) {
+          FUN = function(j, tol) {
             testthat::expect_equal(
               object = stats::coef(object = out$fit[[j]]),
               expected = stats::coef(

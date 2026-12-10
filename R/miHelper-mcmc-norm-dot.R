@@ -49,12 +49,14 @@
 #' @family Multiple Imputation Helper Functions
 #' @keywords miHelper mi internal
 #' @noRd
-.MCMCNorm <- function(x,
-                      patterns,
-                      start,
-                      iter = 1000L,
-                      prior = "noninformative",
-                      ridge_df = 1) {
+.MCMCNorm <- function(
+  x,
+  patterns,
+  start,
+  iter = 1000L,
+  prior = "noninformative",
+  ridge_df = 1
+) {
   mu <- as.vector(x = start$mu)
   sigma <- unname(obj = start$sigma)
   if (prior == "ridge") {

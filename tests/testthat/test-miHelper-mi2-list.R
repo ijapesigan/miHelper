@@ -1,8 +1,7 @@
 ## ---- test-miHelper-mi2-list
 lapply(
   X = 1,
-  FUN = function(i,
-                 text) {
+  FUN = function(i, text) {
     testthat::skip_on_cran()
     data <- .TestMissing()
     testthat::test_that(

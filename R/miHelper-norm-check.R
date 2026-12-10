@@ -27,10 +27,12 @@
 #' @family Multiple Imputation Helper Functions
 #' @keywords miHelper mi internal
 #' @noRd
-.CheckNorm <- function(x,
-                       iter,
-                       prior,
-                       ridge_df) {
+.CheckNorm <- function(
+  x,
+  iter,
+  prior,
+  ridge_df
+) {
   stopifnot(
     is.matrix(x = x) || is.data.frame(x = x)
   )
